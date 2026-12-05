@@ -1,9 +1,9 @@
 {
-"versionCode": 330,
-"versionName": "1.3.29",
-"apkUrl": "https://github.com/lr3556253184-hash/focuslock-release/releases/download/v1.3.29/focuslock-1.3.29.apk",
-"sha256": "f78186f92f0e61e62141e7051ba133908f7fa4632991680f3fbd3366e00667b6",
+"versionCode": 331,
+"versionName": "1.3.30",
+"apkUrl": "https://github.com/lr3556253184-hash/focuslock-release/releases/download/v1.3.30/focuslock-1.3.30.apk",
+"sha256": "082f869b08dd9197e2cfea9487684f7d70f6d266d7fefc2be9bdfa3516eacb29",
 "size": 965398,
-"changelog": "新增视频背景（主页 / 锁定界面），新增内建检查更新",
+"changelog": "视频背景与图片背景改为互斥，修复设置视频后图片不生效",
 "minVersionCode": 300
 }
