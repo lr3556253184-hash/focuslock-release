@@ -1,9 +1,9 @@
 {
-"versionCode": 328,
-"versionName": "1.3.27",
-"apkUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/1484688048/d70f5517-dcec-4007-8482-8762c7d22d44?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-05T16%3A03%3A46Z&rscd=attachment%3B+filename%3Dfocuslock-1.3.27.apk&rsct=application%2Fvnd.android.package-archive&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-05T15%3A03%3A06Z&ske=2026-12-05T16%3A03%3A46Z&sks=b&skv=2018-11-09&sig=uU8%2FHV5EpeDlaY9MHIAGULlxEw9tIRcJ16hgnylL3Ro%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjQ4MzI4NywibmJmIjoxNzk2NDgyOTg3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.gP_GJLLuihNmliofY7cJKgi6kHmWNmjsGDywBF0xObY&response-content-disposition=attachment%3B%20filename%3Dfocuslock-1.3.27.apk&response-content-type=application%2Fvnd.android.package-archive",
-"sha256": "1ea03bceed3f60e39a4f6c6bbc33843051fc5afe34af80bd29607050574d7009",
-"size": 957206,
-"changelog": "修复密码层未全屏、切栏动画改整页滑动",
+"versionCode": 330,
+"versionName": "1.3.29",
+"apkUrl": "https://github.com/lr3556253184-hash/focuslock-release/releases/download/v1.3.29/focuslock-1.3.29.apk",
+"sha256": "f78186f92f0e61e62141e7051ba133908f7fa4632991680f3fbd3366e00667b6",
+"size": 965398,
+"changelog": "新增视频背景（主页 / 锁定界面），新增内建检查更新",
 "minVersionCode": 300
 }
