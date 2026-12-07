@@ -1,9 +1,9 @@
 {
-"versionCode": 401,
-"versionName": "2.0.01",
-"apkUrl": "https://github.com/lr3556253184-hash/focuslock-release/releases/download/v2.0.01/FocusLock-2.0.01.apk",
-"sha256": "e3214f6df1ce99650ea71c54166fccdc8f98ff94ee9da2b11e2d8ce3ecdc7523",
+"versionCode": 402,
+"versionName": "2.0.02",
+"apkUrl": "https://github.com/lr3556253184-hash/focuslock-release/releases/download/v2.0.02/FocusLock-2.0.02.apk",
+"sha256": "2b4171c1f6412beb21f5672610b357f307ef93017abc7ef917fca62b7e066256",
 "size": 1711038,
-"changelog": "底栏选中圆环改为单实例滑动+回弹；页面切换改为缩放淡入滑入+旧页退场的平滑衔接动画",
+"changelog": "底栏选中圆环改为药丸内相对定位，修正偏移；页面切换改为纯并排平移，去掉淡入与缩放叠层",
 "minVersionCode": 300
 }
